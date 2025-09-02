@@ -4,3 +4,13 @@
 # React Router
 /.react-router/
 /build/
+
+# Environment
+.env
+.env.local
+
+# Google Service Account Keys
+service-account.json
+google-service-account.json
+*-service-account.json
+*.serviceaccount.json
